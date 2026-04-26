@@ -1,4 +1,4 @@
-# SalelLens — Universal Data Analytics Dashboard
+# SalelLens — Data Analytics Dashboard
 
 > Upload any data file and instantly get a fully interactive analytics dashboard. No configuration. No API keys. Works entirely in your browser.
 
